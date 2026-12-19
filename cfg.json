@@ -1,0 +1,2546 @@
+{
+  "status": "recovered",
+  "errors": [],
+  "entry": "n_100000_200000",
+  "registers": [
+    "rax",
+    "rcx",
+    "rdx",
+    "rsi",
+    "rdi",
+    "r8",
+    "r9",
+    "cf",
+    "pf",
+    "af",
+    "zf",
+    "sf",
+    "of"
+  ],
+  "bits": {
+    "rax": 64,
+    "rcx": 64,
+    "rdx": 64,
+    "rsi": 64,
+    "rdi": 64,
+    "r8": 64,
+    "r9": 64,
+    "cf": 1,
+    "pf": 1,
+    "af": 1,
+    "zf": 1,
+    "sf": 1,
+    "of": 1
+  },
+  "initial": {
+    "rax": "input",
+    "rcx": 3,
+    "rdx": 0,
+    "rsi": 2097152,
+    "rdi": "input",
+    "r8": null,
+    "r9": null,
+    "cf": null,
+    "pf": null,
+    "af": null,
+    "zf": null,
+    "sf": null,
+    "of": null
+  },
+  "vpc": "rsi",
+  "output": "rax",
+  "updates": 53,
+  "solver_queries": 6,
+  "joins": [
+    {
+      "node": "n_100000_200009",
+      "register": "r8",
+      "old": 18446744073709551615,
+      "new": 2
+    },
+    {
+      "node": "n_100000_200009",
+      "register": "rdx",
+      "old": 0,
+      "new": 1
+    },
+    {
+      "node": "n_100000_200009",
+      "register": "r9",
+      "old": 2097159,
+      "new": 2097161
+    },
+    {
+      "node": "n_100011_20000a",
+      "register": "rdx",
+      "old": 0,
+      "new": null
+    },
+    {
+      "node": "n_100011_20000a",
+      "register": "r9",
+      "old": 2097159,
+      "new": null
+    },
+    {
+      "node": "n_100059_20000a",
+      "register": "rdx",
+      "old": 0,
+      "new": null
+    },
+    {
+      "node": "n_100059_20000a",
+      "register": "r9",
+      "old": 2097159,
+      "new": null
+    },
+    {
+      "node": "n_100000_20000b",
+      "register": "rdx",
+      "old": 0,
+      "new": null
+    },
+    {
+      "node": "n_100000_20000b",
+      "register": "r9",
+      "old": 2097159,
+      "new": null
+    },
+    {
+      "node": "n_100011_20000c",
+      "register": "rdx",
+      "old": 0,
+      "new": null
+    },
+    {
+      "node": "n_100011_20000c",
+      "register": "r9",
+      "old": 2097159,
+      "new": null
+    },
+    {
+      "node": "n_10001b_20000c",
+      "register": "rdx",
+      "old": 0,
+      "new": null
+    },
+    {
+      "node": "n_10001b_20000c",
+      "register": "r9",
+      "old": 2097159,
+      "new": null
+    },
+    {
+      "node": "n_100068_20000c",
+      "register": "rdx",
+      "old": 0,
+      "new": null
+    },
+    {
+      "node": "n_100068_20000c",
+      "register": "r9",
+      "old": 2097159,
+      "new": null
+    },
+    {
+      "node": "n_100000_20000c",
+      "register": "rdx",
+      "old": 1,
+      "new": null
+    },
+    {
+      "node": "n_100000_20000c",
+      "register": "r9",
+      "old": 2097159,
+      "new": null
+    },
+    {
+      "node": "n_100000_20000c",
+      "register": "pf",
+      "old": 0,
+      "new": null
+    },
+    {
+      "node": "n_100000_20000c",
+      "register": "af",
+      "old": 0,
+      "new": null
+    },
+    {
+      "node": "n_100000_20000c",
+      "register": "zf",
+      "old": 0,
+      "new": null
+    },
+    {
+      "node": "n_100000_20000c",
+      "register": "sf",
+      "old": 0,
+      "new": null
+    },
+    {
+      "node": "n_100000_20000c",
+      "register": "of",
+      "old": 0,
+      "new": null
+    },
+    {
+      "node": "n_100011_20000d",
+      "register": "rdx",
+      "old": 1,
+      "new": null
+    },
+    {
+      "node": "n_100011_20000d",
+      "register": "r9",
+      "old": 2097159,
+      "new": null
+    },
+    {
+      "node": "n_10001b_20000d",
+      "register": "rdx",
+      "old": 1,
+      "new": null
+    },
+    {
+      "node": "n_10001b_20000d",
+      "register": "r9",
+      "old": 2097159,
+      "new": null
+    },
+    {
+      "node": "n_100025_20000d",
+      "register": "rdx",
+      "old": 1,
+      "new": null
+    },
+    {
+      "node": "n_100025_20000d",
+      "register": "r9",
+      "old": 2097159,
+      "new": null
+    },
+    {
+      "node": "n_100070_20000d",
+      "register": "rdx",
+      "old": 1,
+      "new": null
+    },
+    {
+      "node": "n_100070_20000d",
+      "register": "r9",
+      "old": 2097159,
+      "new": null
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n_100000_200000",
+      "pc": 1048576,
+      "vpc": 2097152,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097152,
+        "rdi": null,
+        "r8": null,
+        "r9": null,
+        "cf": null,
+        "pf": null,
+        "af": null,
+        "zf": null,
+        "sf": null,
+        "of": null
+      },
+      "updates": {
+        "rax": "n_100000_200000_rax.ll",
+        "rcx": "n_100000_200000_rcx.ll",
+        "rdx": "n_100000_200000_rdx.ll",
+        "rsi": "n_100000_200000_rsi.ll",
+        "rdi": "n_100000_200000_rdi.ll",
+        "r8": "n_100000_200000_r8.ll",
+        "r9": "n_100000_200000_r9.ll",
+        "cf": "n_100000_200000_cf.ll",
+        "pf": "n_100000_200000_pf.ll",
+        "af": "n_100000_200000_af.ll",
+        "zf": "n_100000_200000_zf.ll",
+        "sf": "n_100000_200000_sf.ll",
+        "of": "n_100000_200000_of.ll"
+      },
+      "next": "n_100000_200000_next.ll",
+      "instructions": [
+        {
+          "address": 1048576,
+          "asm": "movzx r8d, byte ptr [rsi]"
+        },
+        {
+          "address": 1048580,
+          "asm": "inc rsi"
+        },
+        {
+          "address": 1048583,
+          "asm": "cmp r8b, 0x10"
+        },
+        {
+          "address": 1048587,
+          "asm": "je 0x10004f"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048655,
+          "vpc": 2097153,
+          "node": "n_10004f_200001",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100000_200001",
+      "pc": 1048576,
+      "vpc": 2097153,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097153,
+        "rdi": null,
+        "r8": 16,
+        "r9": null,
+        "cf": 0,
+        "pf": 1,
+        "af": 0,
+        "zf": 1,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100000_200001_rax.ll",
+        "rcx": "n_100000_200001_rcx.ll",
+        "rdx": "n_100000_200001_rdx.ll",
+        "rsi": "n_100000_200001_rsi.ll",
+        "rdi": "n_100000_200001_rdi.ll",
+        "r8": "n_100000_200001_r8.ll",
+        "r9": "n_100000_200001_r9.ll",
+        "cf": "n_100000_200001_cf.ll",
+        "pf": "n_100000_200001_pf.ll",
+        "af": "n_100000_200001_af.ll",
+        "zf": "n_100000_200001_zf.ll",
+        "sf": "n_100000_200001_sf.ll",
+        "of": "n_100000_200001_of.ll"
+      },
+      "next": "n_100000_200001_next.ll",
+      "instructions": [
+        {
+          "address": 1048576,
+          "asm": "movzx r8d, byte ptr [rsi]"
+        },
+        {
+          "address": 1048580,
+          "asm": "inc rsi"
+        },
+        {
+          "address": 1048583,
+          "asm": "cmp r8b, 0x10"
+        },
+        {
+          "address": 1048587,
+          "asm": "je 0x10004f"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048593,
+          "vpc": 2097154,
+          "node": "n_100011_200002",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100000_200003",
+      "pc": 1048576,
+      "vpc": 2097155,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097155,
+        "rdi": null,
+        "r8": 4,
+        "r9": 2097159,
+        "cf": null,
+        "pf": null,
+        "af": null,
+        "zf": null,
+        "sf": null,
+        "of": null
+      },
+      "updates": {
+        "rax": "n_100000_200003_rax.ll",
+        "rcx": "n_100000_200003_rcx.ll",
+        "rdx": "n_100000_200003_rdx.ll",
+        "rsi": "n_100000_200003_rsi.ll",
+        "rdi": "n_100000_200003_rdi.ll",
+        "r8": "n_100000_200003_r8.ll",
+        "r9": "n_100000_200003_r9.ll",
+        "cf": "n_100000_200003_cf.ll",
+        "pf": "n_100000_200003_pf.ll",
+        "af": "n_100000_200003_af.ll",
+        "zf": "n_100000_200003_zf.ll",
+        "sf": "n_100000_200003_sf.ll",
+        "of": "n_100000_200003_of.ll"
+      },
+      "next": "n_100000_200003_next.ll",
+      "instructions": [
+        {
+          "address": 1048576,
+          "asm": "movzx r8d, byte ptr [rsi]"
+        },
+        {
+          "address": 1048580,
+          "asm": "inc rsi"
+        },
+        {
+          "address": 1048583,
+          "asm": "cmp r8b, 0x10"
+        },
+        {
+          "address": 1048587,
+          "asm": "je 0x10004f"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048593,
+          "vpc": 2097156,
+          "node": "n_100011_200004",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100000_200005",
+      "pc": 1048576,
+      "vpc": 2097157,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097157,
+        "rdi": null,
+        "r8": 1,
+        "r9": 2097159,
+        "cf": null,
+        "pf": null,
+        "af": null,
+        "zf": null,
+        "sf": null,
+        "of": null
+      },
+      "updates": {
+        "rax": "n_100000_200005_rax.ll",
+        "rcx": "n_100000_200005_rcx.ll",
+        "rdx": "n_100000_200005_rdx.ll",
+        "rsi": "n_100000_200005_rsi.ll",
+        "rdi": "n_100000_200005_rdi.ll",
+        "r8": "n_100000_200005_r8.ll",
+        "r9": "n_100000_200005_r9.ll",
+        "cf": "n_100000_200005_cf.ll",
+        "pf": "n_100000_200005_pf.ll",
+        "af": "n_100000_200005_af.ll",
+        "zf": "n_100000_200005_zf.ll",
+        "sf": "n_100000_200005_sf.ll",
+        "of": "n_100000_200005_of.ll"
+      },
+      "next": "n_100000_200005_next.ll",
+      "instructions": [
+        {
+          "address": 1048576,
+          "asm": "movzx r8d, byte ptr [rsi]"
+        },
+        {
+          "address": 1048580,
+          "asm": "inc rsi"
+        },
+        {
+          "address": 1048583,
+          "asm": "cmp r8b, 0x10"
+        },
+        {
+          "address": 1048587,
+          "asm": "je 0x10004f"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048593,
+          "vpc": 2097158,
+          "node": "n_100011_200006",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100000_200007",
+      "pc": 1048576,
+      "vpc": 2097159,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097159,
+        "rdi": null,
+        "r8": 4,
+        "r9": 2097159,
+        "cf": null,
+        "pf": null,
+        "af": null,
+        "zf": null,
+        "sf": null,
+        "of": null
+      },
+      "updates": {
+        "rax": "n_100000_200007_rax.ll",
+        "rcx": "n_100000_200007_rcx.ll",
+        "rdx": "n_100000_200007_rdx.ll",
+        "rsi": "n_100000_200007_rsi.ll",
+        "rdi": "n_100000_200007_rdi.ll",
+        "r8": "n_100000_200007_r8.ll",
+        "r9": "n_100000_200007_r9.ll",
+        "cf": "n_100000_200007_cf.ll",
+        "pf": "n_100000_200007_pf.ll",
+        "af": "n_100000_200007_af.ll",
+        "zf": "n_100000_200007_zf.ll",
+        "sf": "n_100000_200007_sf.ll",
+        "of": "n_100000_200007_of.ll"
+      },
+      "next": "n_100000_200007_next.ll",
+      "instructions": [
+        {
+          "address": 1048576,
+          "asm": "movzx r8d, byte ptr [rsi]"
+        },
+        {
+          "address": 1048580,
+          "asm": "inc rsi"
+        },
+        {
+          "address": 1048583,
+          "asm": "cmp r8b, 0x10"
+        },
+        {
+          "address": 1048587,
+          "asm": "je 0x10004f"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048593,
+          "vpc": 2097160,
+          "node": "n_100011_200008",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100000_200009",
+      "pc": 1048576,
+      "vpc": 2097161,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097161,
+        "rdi": null,
+        "r8": null,
+        "r9": null,
+        "cf": null,
+        "pf": null,
+        "af": null,
+        "zf": null,
+        "sf": null,
+        "of": null
+      },
+      "updates": {
+        "rax": "n_100000_200009_rax.ll",
+        "rcx": "n_100000_200009_rcx.ll",
+        "rdx": "n_100000_200009_rdx.ll",
+        "rsi": "n_100000_200009_rsi.ll",
+        "rdi": "n_100000_200009_rdi.ll",
+        "r8": "n_100000_200009_r8.ll",
+        "r9": "n_100000_200009_r9.ll",
+        "cf": "n_100000_200009_cf.ll",
+        "pf": "n_100000_200009_pf.ll",
+        "af": "n_100000_200009_af.ll",
+        "zf": "n_100000_200009_zf.ll",
+        "sf": "n_100000_200009_sf.ll",
+        "of": "n_100000_200009_of.ll"
+      },
+      "next": "n_100000_200009_next.ll",
+      "instructions": [
+        {
+          "address": 1048576,
+          "asm": "movzx r8d, byte ptr [rsi]"
+        },
+        {
+          "address": 1048580,
+          "asm": "inc rsi"
+        },
+        {
+          "address": 1048583,
+          "asm": "cmp r8b, 0x10"
+        },
+        {
+          "address": 1048587,
+          "asm": "je 0x10004f"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048593,
+          "vpc": 2097162,
+          "node": "n_100011_20000a",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100000_20000b",
+      "pc": 1048576,
+      "vpc": 2097163,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097163,
+        "rdi": null,
+        "r8": 3,
+        "r9": null,
+        "cf": null,
+        "pf": null,
+        "af": null,
+        "zf": null,
+        "sf": null,
+        "of": null
+      },
+      "updates": {
+        "rax": "n_100000_20000b_rax.ll",
+        "rcx": "n_100000_20000b_rcx.ll",
+        "rdx": "n_100000_20000b_rdx.ll",
+        "rsi": "n_100000_20000b_rsi.ll",
+        "rdi": "n_100000_20000b_rdi.ll",
+        "r8": "n_100000_20000b_r8.ll",
+        "r9": "n_100000_20000b_r9.ll",
+        "cf": "n_100000_20000b_cf.ll",
+        "pf": "n_100000_20000b_pf.ll",
+        "af": "n_100000_20000b_af.ll",
+        "zf": "n_100000_20000b_zf.ll",
+        "sf": "n_100000_20000b_sf.ll",
+        "of": "n_100000_20000b_of.ll"
+      },
+      "next": "n_100000_20000b_next.ll",
+      "instructions": [
+        {
+          "address": 1048576,
+          "asm": "movzx r8d, byte ptr [rsi]"
+        },
+        {
+          "address": 1048580,
+          "asm": "inc rsi"
+        },
+        {
+          "address": 1048583,
+          "asm": "cmp r8b, 0x10"
+        },
+        {
+          "address": 1048587,
+          "asm": "je 0x10004f"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048593,
+          "vpc": 2097164,
+          "node": "n_100011_20000c",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100000_20000c",
+      "pc": 1048576,
+      "vpc": 2097164,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097164,
+        "rdi": null,
+        "r8": 48,
+        "r9": null,
+        "cf": 0,
+        "pf": null,
+        "af": null,
+        "zf": null,
+        "sf": null,
+        "of": null
+      },
+      "updates": {
+        "rax": "n_100000_20000c_rax.ll",
+        "rcx": "n_100000_20000c_rcx.ll",
+        "rdx": "n_100000_20000c_rdx.ll",
+        "rsi": "n_100000_20000c_rsi.ll",
+        "rdi": "n_100000_20000c_rdi.ll",
+        "r8": "n_100000_20000c_r8.ll",
+        "r9": "n_100000_20000c_r9.ll",
+        "cf": "n_100000_20000c_cf.ll",
+        "pf": "n_100000_20000c_pf.ll",
+        "af": "n_100000_20000c_af.ll",
+        "zf": "n_100000_20000c_zf.ll",
+        "sf": "n_100000_20000c_sf.ll",
+        "of": "n_100000_20000c_of.ll"
+      },
+      "next": "n_100000_20000c_next.ll",
+      "instructions": [
+        {
+          "address": 1048576,
+          "asm": "movzx r8d, byte ptr [rsi]"
+        },
+        {
+          "address": 1048580,
+          "asm": "inc rsi"
+        },
+        {
+          "address": 1048583,
+          "asm": "cmp r8b, 0x10"
+        },
+        {
+          "address": 1048587,
+          "asm": "je 0x10004f"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048593,
+          "vpc": 2097165,
+          "node": "n_100011_20000d",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100000_20000e",
+      "pc": 1048576,
+      "vpc": 2097166,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097166,
+        "rdi": null,
+        "r8": 18446744073709551611,
+        "r9": 2097161,
+        "cf": null,
+        "pf": null,
+        "af": null,
+        "zf": null,
+        "sf": null,
+        "of": null
+      },
+      "updates": {
+        "rax": "n_100000_20000e_rax.ll",
+        "rcx": "n_100000_20000e_rcx.ll",
+        "rdx": "n_100000_20000e_rdx.ll",
+        "rsi": "n_100000_20000e_rsi.ll",
+        "rdi": "n_100000_20000e_rdi.ll",
+        "r8": "n_100000_20000e_r8.ll",
+        "r9": "n_100000_20000e_r9.ll",
+        "cf": "n_100000_20000e_cf.ll",
+        "pf": "n_100000_20000e_pf.ll",
+        "af": "n_100000_20000e_af.ll",
+        "zf": "n_100000_20000e_zf.ll",
+        "sf": "n_100000_20000e_sf.ll",
+        "of": "n_100000_20000e_of.ll"
+      },
+      "next": "n_100000_20000e_next.ll",
+      "instructions": [
+        {
+          "address": 1048576,
+          "asm": "movzx r8d, byte ptr [rsi]"
+        },
+        {
+          "address": 1048580,
+          "asm": "inc rsi"
+        },
+        {
+          "address": 1048583,
+          "asm": "cmp r8b, 0x10"
+        },
+        {
+          "address": 1048587,
+          "asm": "je 0x10004f"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048593,
+          "vpc": 2097167,
+          "node": "n_100011_20000f",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100011_200002",
+      "pc": 1048593,
+      "vpc": 2097154,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097154,
+        "rdi": null,
+        "r8": 80,
+        "r9": null,
+        "cf": 0,
+        "pf": 0,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100011_200002_rax.ll",
+        "rcx": "n_100011_200002_rcx.ll",
+        "rdx": "n_100011_200002_rdx.ll",
+        "rsi": "n_100011_200002_rsi.ll",
+        "rdi": "n_100011_200002_rdi.ll",
+        "r8": "n_100011_200002_r8.ll",
+        "r9": "n_100011_200002_r9.ll",
+        "cf": "n_100011_200002_cf.ll",
+        "pf": "n_100011_200002_pf.ll",
+        "af": "n_100011_200002_af.ll",
+        "zf": "n_100011_200002_zf.ll",
+        "sf": "n_100011_200002_sf.ll",
+        "of": "n_100011_200002_of.ll"
+      },
+      "next": "n_100011_200002_next.ll",
+      "instructions": [
+        {
+          "address": 1048593,
+          "asm": "cmp r8b, 0x20"
+        },
+        {
+          "address": 1048597,
+          "asm": "je 0x100059"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048603,
+          "vpc": 2097154,
+          "node": "n_10001b_200002",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100011_200004",
+      "pc": 1048593,
+      "vpc": 2097156,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097156,
+        "rdi": null,
+        "r8": 32,
+        "r9": 2097159,
+        "cf": 0,
+        "pf": 0,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100011_200004_rax.ll",
+        "rcx": "n_100011_200004_rcx.ll",
+        "rdx": "n_100011_200004_rdx.ll",
+        "rsi": "n_100011_200004_rsi.ll",
+        "rdi": "n_100011_200004_rdi.ll",
+        "r8": "n_100011_200004_r8.ll",
+        "r9": "n_100011_200004_r9.ll",
+        "cf": "n_100011_200004_cf.ll",
+        "pf": "n_100011_200004_pf.ll",
+        "af": "n_100011_200004_af.ll",
+        "zf": "n_100011_200004_zf.ll",
+        "sf": "n_100011_200004_sf.ll",
+        "of": "n_100011_200004_of.ll"
+      },
+      "next": "n_100011_200004_next.ll",
+      "instructions": [
+        {
+          "address": 1048593,
+          "asm": "cmp r8b, 0x20"
+        },
+        {
+          "address": 1048597,
+          "asm": "je 0x100059"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048665,
+          "vpc": 2097156,
+          "node": "n_100059_200004",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100011_200006",
+      "pc": 1048593,
+      "vpc": 2097158,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097158,
+        "rdi": null,
+        "r8": 96,
+        "r9": 2097159,
+        "cf": 0,
+        "pf": 1,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100011_200006_rax.ll",
+        "rcx": "n_100011_200006_rcx.ll",
+        "rdx": "n_100011_200006_rdx.ll",
+        "rsi": "n_100011_200006_rsi.ll",
+        "rdi": "n_100011_200006_rdi.ll",
+        "r8": "n_100011_200006_r8.ll",
+        "r9": "n_100011_200006_r9.ll",
+        "cf": "n_100011_200006_cf.ll",
+        "pf": "n_100011_200006_pf.ll",
+        "af": "n_100011_200006_af.ll",
+        "zf": "n_100011_200006_zf.ll",
+        "sf": "n_100011_200006_sf.ll",
+        "of": "n_100011_200006_of.ll"
+      },
+      "next": "n_100011_200006_next.ll",
+      "instructions": [
+        {
+          "address": 1048593,
+          "asm": "cmp r8b, 0x20"
+        },
+        {
+          "address": 1048597,
+          "asm": "je 0x100059"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048603,
+          "vpc": 2097158,
+          "node": "n_10001b_200006",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100011_200008",
+      "pc": 1048593,
+      "vpc": 2097160,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097160,
+        "rdi": null,
+        "r8": 32,
+        "r9": 2097159,
+        "cf": 0,
+        "pf": 0,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100011_200008_rax.ll",
+        "rcx": "n_100011_200008_rcx.ll",
+        "rdx": "n_100011_200008_rdx.ll",
+        "rsi": "n_100011_200008_rsi.ll",
+        "rdi": "n_100011_200008_rdi.ll",
+        "r8": "n_100011_200008_r8.ll",
+        "r9": "n_100011_200008_r9.ll",
+        "cf": "n_100011_200008_cf.ll",
+        "pf": "n_100011_200008_pf.ll",
+        "af": "n_100011_200008_af.ll",
+        "zf": "n_100011_200008_zf.ll",
+        "sf": "n_100011_200008_sf.ll",
+        "of": "n_100011_200008_of.ll"
+      },
+      "next": "n_100011_200008_next.ll",
+      "instructions": [
+        {
+          "address": 1048593,
+          "asm": "cmp r8b, 0x20"
+        },
+        {
+          "address": 1048597,
+          "asm": "je 0x100059"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048665,
+          "vpc": 2097160,
+          "node": "n_100059_200008",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100011_20000a",
+      "pc": 1048593,
+      "vpc": 2097162,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097162,
+        "rdi": null,
+        "r8": 32,
+        "r9": null,
+        "cf": 0,
+        "pf": 0,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100011_20000a_rax.ll",
+        "rcx": "n_100011_20000a_rcx.ll",
+        "rdx": "n_100011_20000a_rdx.ll",
+        "rsi": "n_100011_20000a_rsi.ll",
+        "rdi": "n_100011_20000a_rdi.ll",
+        "r8": "n_100011_20000a_r8.ll",
+        "r9": "n_100011_20000a_r9.ll",
+        "cf": "n_100011_20000a_cf.ll",
+        "pf": "n_100011_20000a_pf.ll",
+        "af": "n_100011_20000a_af.ll",
+        "zf": "n_100011_20000a_zf.ll",
+        "sf": "n_100011_20000a_sf.ll",
+        "of": "n_100011_20000a_of.ll"
+      },
+      "next": "n_100011_20000a_next.ll",
+      "instructions": [
+        {
+          "address": 1048593,
+          "asm": "cmp r8b, 0x20"
+        },
+        {
+          "address": 1048597,
+          "asm": "je 0x100059"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048665,
+          "vpc": 2097162,
+          "node": "n_100059_20000a",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100011_20000c",
+      "pc": 1048593,
+      "vpc": 2097164,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097164,
+        "rdi": null,
+        "r8": 48,
+        "r9": null,
+        "cf": 0,
+        "pf": 0,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100011_20000c_rax.ll",
+        "rcx": "n_100011_20000c_rcx.ll",
+        "rdx": "n_100011_20000c_rdx.ll",
+        "rsi": "n_100011_20000c_rsi.ll",
+        "rdi": "n_100011_20000c_rdi.ll",
+        "r8": "n_100011_20000c_r8.ll",
+        "r9": "n_100011_20000c_r9.ll",
+        "cf": "n_100011_20000c_cf.ll",
+        "pf": "n_100011_20000c_pf.ll",
+        "af": "n_100011_20000c_af.ll",
+        "zf": "n_100011_20000c_zf.ll",
+        "sf": "n_100011_20000c_sf.ll",
+        "of": "n_100011_20000c_of.ll"
+      },
+      "next": "n_100011_20000c_next.ll",
+      "instructions": [
+        {
+          "address": 1048593,
+          "asm": "cmp r8b, 0x20"
+        },
+        {
+          "address": 1048597,
+          "asm": "je 0x100059"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048603,
+          "vpc": 2097164,
+          "node": "n_10001b_20000c",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100011_20000d",
+      "pc": 1048593,
+      "vpc": 2097165,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097165,
+        "rdi": null,
+        "r8": 64,
+        "r9": null,
+        "cf": 0,
+        "pf": 1,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100011_20000d_rax.ll",
+        "rcx": "n_100011_20000d_rcx.ll",
+        "rdx": "n_100011_20000d_rdx.ll",
+        "rsi": "n_100011_20000d_rsi.ll",
+        "rdi": "n_100011_20000d_rdi.ll",
+        "r8": "n_100011_20000d_r8.ll",
+        "r9": "n_100011_20000d_r9.ll",
+        "cf": "n_100011_20000d_cf.ll",
+        "pf": "n_100011_20000d_pf.ll",
+        "af": "n_100011_20000d_af.ll",
+        "zf": "n_100011_20000d_zf.ll",
+        "sf": "n_100011_20000d_sf.ll",
+        "of": "n_100011_20000d_of.ll"
+      },
+      "next": "n_100011_20000d_next.ll",
+      "instructions": [
+        {
+          "address": 1048593,
+          "asm": "cmp r8b, 0x20"
+        },
+        {
+          "address": 1048597,
+          "asm": "je 0x100059"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048603,
+          "vpc": 2097165,
+          "node": "n_10001b_20000d",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100011_20000f",
+      "pc": 1048593,
+      "vpc": 2097167,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097167,
+        "rdi": null,
+        "r8": 255,
+        "r9": 2097161,
+        "cf": 0,
+        "pf": 0,
+        "af": 0,
+        "zf": 0,
+        "sf": 1,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100011_20000f_rax.ll",
+        "rcx": "n_100011_20000f_rcx.ll",
+        "rdx": "n_100011_20000f_rdx.ll",
+        "rsi": "n_100011_20000f_rsi.ll",
+        "rdi": "n_100011_20000f_rdi.ll",
+        "r8": "n_100011_20000f_r8.ll",
+        "r9": "n_100011_20000f_r9.ll",
+        "cf": "n_100011_20000f_cf.ll",
+        "pf": "n_100011_20000f_pf.ll",
+        "af": "n_100011_20000f_af.ll",
+        "zf": "n_100011_20000f_zf.ll",
+        "sf": "n_100011_20000f_sf.ll",
+        "of": "n_100011_20000f_of.ll"
+      },
+      "next": "n_100011_20000f_next.ll",
+      "instructions": [
+        {
+          "address": 1048593,
+          "asm": "cmp r8b, 0x20"
+        },
+        {
+          "address": 1048597,
+          "asm": "je 0x100059"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048603,
+          "vpc": 2097167,
+          "node": "n_10001b_20000f",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_10001b_200002",
+      "pc": 1048603,
+      "vpc": 2097154,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097154,
+        "rdi": null,
+        "r8": 80,
+        "r9": null,
+        "cf": 0,
+        "pf": 1,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_10001b_200002_rax.ll",
+        "rcx": "n_10001b_200002_rcx.ll",
+        "rdx": "n_10001b_200002_rdx.ll",
+        "rsi": "n_10001b_200002_rsi.ll",
+        "rdi": "n_10001b_200002_rdi.ll",
+        "r8": "n_10001b_200002_r8.ll",
+        "r9": "n_10001b_200002_r9.ll",
+        "cf": "n_10001b_200002_cf.ll",
+        "pf": "n_10001b_200002_pf.ll",
+        "af": "n_10001b_200002_af.ll",
+        "zf": "n_10001b_200002_zf.ll",
+        "sf": "n_10001b_200002_sf.ll",
+        "of": "n_10001b_200002_of.ll"
+      },
+      "next": "n_10001b_200002_next.ll",
+      "instructions": [
+        {
+          "address": 1048603,
+          "asm": "cmp r8b, 0x30"
+        },
+        {
+          "address": 1048607,
+          "asm": "je 0x100068"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048613,
+          "vpc": 2097154,
+          "node": "n_100025_200002",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_10001b_200006",
+      "pc": 1048603,
+      "vpc": 2097158,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097158,
+        "rdi": null,
+        "r8": 96,
+        "r9": 2097159,
+        "cf": 0,
+        "pf": 0,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_10001b_200006_rax.ll",
+        "rcx": "n_10001b_200006_rcx.ll",
+        "rdx": "n_10001b_200006_rdx.ll",
+        "rsi": "n_10001b_200006_rsi.ll",
+        "rdi": "n_10001b_200006_rdi.ll",
+        "r8": "n_10001b_200006_r8.ll",
+        "r9": "n_10001b_200006_r9.ll",
+        "cf": "n_10001b_200006_cf.ll",
+        "pf": "n_10001b_200006_pf.ll",
+        "af": "n_10001b_200006_af.ll",
+        "zf": "n_10001b_200006_zf.ll",
+        "sf": "n_10001b_200006_sf.ll",
+        "of": "n_10001b_200006_of.ll"
+      },
+      "next": "n_10001b_200006_next.ll",
+      "instructions": [
+        {
+          "address": 1048603,
+          "asm": "cmp r8b, 0x30"
+        },
+        {
+          "address": 1048607,
+          "asm": "je 0x100068"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048613,
+          "vpc": 2097158,
+          "node": "n_100025_200006",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_10001b_20000c",
+      "pc": 1048603,
+      "vpc": 2097164,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097164,
+        "rdi": null,
+        "r8": 48,
+        "r9": null,
+        "cf": 0,
+        "pf": 0,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_10001b_20000c_rax.ll",
+        "rcx": "n_10001b_20000c_rcx.ll",
+        "rdx": "n_10001b_20000c_rdx.ll",
+        "rsi": "n_10001b_20000c_rsi.ll",
+        "rdi": "n_10001b_20000c_rdi.ll",
+        "r8": "n_10001b_20000c_r8.ll",
+        "r9": "n_10001b_20000c_r9.ll",
+        "cf": "n_10001b_20000c_cf.ll",
+        "pf": "n_10001b_20000c_pf.ll",
+        "af": "n_10001b_20000c_af.ll",
+        "zf": "n_10001b_20000c_zf.ll",
+        "sf": "n_10001b_20000c_sf.ll",
+        "of": "n_10001b_20000c_of.ll"
+      },
+      "next": "n_10001b_20000c_next.ll",
+      "instructions": [
+        {
+          "address": 1048603,
+          "asm": "cmp r8b, 0x30"
+        },
+        {
+          "address": 1048607,
+          "asm": "je 0x100068"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048680,
+          "vpc": 2097164,
+          "node": "n_100068_20000c",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_10001b_20000d",
+      "pc": 1048603,
+      "vpc": 2097165,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097165,
+        "rdi": null,
+        "r8": 64,
+        "r9": null,
+        "cf": 0,
+        "pf": 0,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_10001b_20000d_rax.ll",
+        "rcx": "n_10001b_20000d_rcx.ll",
+        "rdx": "n_10001b_20000d_rdx.ll",
+        "rsi": "n_10001b_20000d_rsi.ll",
+        "rdi": "n_10001b_20000d_rdi.ll",
+        "r8": "n_10001b_20000d_r8.ll",
+        "r9": "n_10001b_20000d_r9.ll",
+        "cf": "n_10001b_20000d_cf.ll",
+        "pf": "n_10001b_20000d_pf.ll",
+        "af": "n_10001b_20000d_af.ll",
+        "zf": "n_10001b_20000d_zf.ll",
+        "sf": "n_10001b_20000d_sf.ll",
+        "of": "n_10001b_20000d_of.ll"
+      },
+      "next": "n_10001b_20000d_next.ll",
+      "instructions": [
+        {
+          "address": 1048603,
+          "asm": "cmp r8b, 0x30"
+        },
+        {
+          "address": 1048607,
+          "asm": "je 0x100068"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048613,
+          "vpc": 2097165,
+          "node": "n_100025_20000d",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_10001b_20000f",
+      "pc": 1048603,
+      "vpc": 2097167,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097167,
+        "rdi": null,
+        "r8": 255,
+        "r9": 2097161,
+        "cf": 0,
+        "pf": 0,
+        "af": 0,
+        "zf": 0,
+        "sf": 1,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_10001b_20000f_rax.ll",
+        "rcx": "n_10001b_20000f_rcx.ll",
+        "rdx": "n_10001b_20000f_rdx.ll",
+        "rsi": "n_10001b_20000f_rsi.ll",
+        "rdi": "n_10001b_20000f_rdi.ll",
+        "r8": "n_10001b_20000f_r8.ll",
+        "r9": "n_10001b_20000f_r9.ll",
+        "cf": "n_10001b_20000f_cf.ll",
+        "pf": "n_10001b_20000f_pf.ll",
+        "af": "n_10001b_20000f_af.ll",
+        "zf": "n_10001b_20000f_zf.ll",
+        "sf": "n_10001b_20000f_sf.ll",
+        "of": "n_10001b_20000f_of.ll"
+      },
+      "next": "n_10001b_20000f_next.ll",
+      "instructions": [
+        {
+          "address": 1048603,
+          "asm": "cmp r8b, 0x30"
+        },
+        {
+          "address": 1048607,
+          "asm": "je 0x100068"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048613,
+          "vpc": 2097167,
+          "node": "n_100025_20000f",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100025_200002",
+      "pc": 1048613,
+      "vpc": 2097154,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097154,
+        "rdi": null,
+        "r8": 80,
+        "r9": null,
+        "cf": 0,
+        "pf": 0,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100025_200002_rax.ll",
+        "rcx": "n_100025_200002_rcx.ll",
+        "rdx": "n_100025_200002_rdx.ll",
+        "rsi": "n_100025_200002_rsi.ll",
+        "rdi": "n_100025_200002_rdi.ll",
+        "r8": "n_100025_200002_r8.ll",
+        "r9": "n_100025_200002_r9.ll",
+        "cf": "n_100025_200002_cf.ll",
+        "pf": "n_100025_200002_pf.ll",
+        "af": "n_100025_200002_af.ll",
+        "zf": "n_100025_200002_zf.ll",
+        "sf": "n_100025_200002_sf.ll",
+        "of": "n_100025_200002_of.ll"
+      },
+      "next": "n_100025_200002_next.ll",
+      "instructions": [
+        {
+          "address": 1048613,
+          "asm": "cmp r8b, 0x40"
+        },
+        {
+          "address": 1048617,
+          "asm": "je 0x100070"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048623,
+          "vpc": 2097154,
+          "node": "n_10002f_200002",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100025_200006",
+      "pc": 1048613,
+      "vpc": 2097158,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097158,
+        "rdi": null,
+        "r8": 96,
+        "r9": 2097159,
+        "cf": 0,
+        "pf": 1,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100025_200006_rax.ll",
+        "rcx": "n_100025_200006_rcx.ll",
+        "rdx": "n_100025_200006_rdx.ll",
+        "rsi": "n_100025_200006_rsi.ll",
+        "rdi": "n_100025_200006_rdi.ll",
+        "r8": "n_100025_200006_r8.ll",
+        "r9": "n_100025_200006_r9.ll",
+        "cf": "n_100025_200006_cf.ll",
+        "pf": "n_100025_200006_pf.ll",
+        "af": "n_100025_200006_af.ll",
+        "zf": "n_100025_200006_zf.ll",
+        "sf": "n_100025_200006_sf.ll",
+        "of": "n_100025_200006_of.ll"
+      },
+      "next": "n_100025_200006_next.ll",
+      "instructions": [
+        {
+          "address": 1048613,
+          "asm": "cmp r8b, 0x40"
+        },
+        {
+          "address": 1048617,
+          "asm": "je 0x100070"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048623,
+          "vpc": 2097158,
+          "node": "n_10002f_200006",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100025_20000d",
+      "pc": 1048613,
+      "vpc": 2097165,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097165,
+        "rdi": null,
+        "r8": 64,
+        "r9": null,
+        "cf": 0,
+        "pf": 0,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100025_20000d_rax.ll",
+        "rcx": "n_100025_20000d_rcx.ll",
+        "rdx": "n_100025_20000d_rdx.ll",
+        "rsi": "n_100025_20000d_rsi.ll",
+        "rdi": "n_100025_20000d_rdi.ll",
+        "r8": "n_100025_20000d_r8.ll",
+        "r9": "n_100025_20000d_r9.ll",
+        "cf": "n_100025_20000d_cf.ll",
+        "pf": "n_100025_20000d_pf.ll",
+        "af": "n_100025_20000d_af.ll",
+        "zf": "n_100025_20000d_zf.ll",
+        "sf": "n_100025_20000d_sf.ll",
+        "of": "n_100025_20000d_of.ll"
+      },
+      "next": "n_100025_20000d_next.ll",
+      "instructions": [
+        {
+          "address": 1048613,
+          "asm": "cmp r8b, 0x40"
+        },
+        {
+          "address": 1048617,
+          "asm": "je 0x100070"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048688,
+          "vpc": 2097165,
+          "node": "n_100070_20000d",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100025_20000f",
+      "pc": 1048613,
+      "vpc": 2097167,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097167,
+        "rdi": null,
+        "r8": 255,
+        "r9": 2097161,
+        "cf": 0,
+        "pf": 1,
+        "af": 0,
+        "zf": 0,
+        "sf": 1,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100025_20000f_rax.ll",
+        "rcx": "n_100025_20000f_rcx.ll",
+        "rdx": "n_100025_20000f_rdx.ll",
+        "rsi": "n_100025_20000f_rsi.ll",
+        "rdi": "n_100025_20000f_rdi.ll",
+        "r8": "n_100025_20000f_r8.ll",
+        "r9": "n_100025_20000f_r9.ll",
+        "cf": "n_100025_20000f_cf.ll",
+        "pf": "n_100025_20000f_pf.ll",
+        "af": "n_100025_20000f_af.ll",
+        "zf": "n_100025_20000f_zf.ll",
+        "sf": "n_100025_20000f_sf.ll",
+        "of": "n_100025_20000f_of.ll"
+      },
+      "next": "n_100025_20000f_next.ll",
+      "instructions": [
+        {
+          "address": 1048613,
+          "asm": "cmp r8b, 0x40"
+        },
+        {
+          "address": 1048617,
+          "asm": "je 0x100070"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048623,
+          "vpc": 2097167,
+          "node": "n_10002f_20000f",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_10002f_200002",
+      "pc": 1048623,
+      "vpc": 2097154,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097154,
+        "rdi": null,
+        "r8": 80,
+        "r9": null,
+        "cf": 0,
+        "pf": 0,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_10002f_200002_rax.ll",
+        "rcx": "n_10002f_200002_rcx.ll",
+        "rdx": "n_10002f_200002_rdx.ll",
+        "rsi": "n_10002f_200002_rsi.ll",
+        "rdi": "n_10002f_200002_rdi.ll",
+        "r8": "n_10002f_200002_r8.ll",
+        "r9": "n_10002f_200002_r9.ll",
+        "cf": "n_10002f_200002_cf.ll",
+        "pf": "n_10002f_200002_pf.ll",
+        "af": "n_10002f_200002_af.ll",
+        "zf": "n_10002f_200002_zf.ll",
+        "sf": "n_10002f_200002_sf.ll",
+        "of": "n_10002f_200002_of.ll"
+      },
+      "next": "n_10002f_200002_next.ll",
+      "instructions": [
+        {
+          "address": 1048623,
+          "asm": "cmp r8b, 0x50"
+        },
+        {
+          "address": 1048627,
+          "asm": "je 0x100087"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048711,
+          "vpc": 2097154,
+          "node": "n_100087_200002",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_10002f_200006",
+      "pc": 1048623,
+      "vpc": 2097158,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097158,
+        "rdi": null,
+        "r8": 96,
+        "r9": 2097159,
+        "cf": 0,
+        "pf": 0,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_10002f_200006_rax.ll",
+        "rcx": "n_10002f_200006_rcx.ll",
+        "rdx": "n_10002f_200006_rdx.ll",
+        "rsi": "n_10002f_200006_rsi.ll",
+        "rdi": "n_10002f_200006_rdi.ll",
+        "r8": "n_10002f_200006_r8.ll",
+        "r9": "n_10002f_200006_r9.ll",
+        "cf": "n_10002f_200006_cf.ll",
+        "pf": "n_10002f_200006_pf.ll",
+        "af": "n_10002f_200006_af.ll",
+        "zf": "n_10002f_200006_zf.ll",
+        "sf": "n_10002f_200006_sf.ll",
+        "of": "n_10002f_200006_of.ll"
+      },
+      "next": "n_10002f_200006_next.ll",
+      "instructions": [
+        {
+          "address": 1048623,
+          "asm": "cmp r8b, 0x50"
+        },
+        {
+          "address": 1048627,
+          "asm": "je 0x100087"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048633,
+          "vpc": 2097158,
+          "node": "n_100039_200006",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_10002f_20000f",
+      "pc": 1048623,
+      "vpc": 2097167,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097167,
+        "rdi": null,
+        "r8": 255,
+        "r9": 2097161,
+        "cf": 0,
+        "pf": 0,
+        "af": 0,
+        "zf": 0,
+        "sf": 1,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_10002f_20000f_rax.ll",
+        "rcx": "n_10002f_20000f_rcx.ll",
+        "rdx": "n_10002f_20000f_rdx.ll",
+        "rsi": "n_10002f_20000f_rsi.ll",
+        "rdi": "n_10002f_20000f_rdi.ll",
+        "r8": "n_10002f_20000f_r8.ll",
+        "r9": "n_10002f_20000f_r9.ll",
+        "cf": "n_10002f_20000f_cf.ll",
+        "pf": "n_10002f_20000f_pf.ll",
+        "af": "n_10002f_20000f_af.ll",
+        "zf": "n_10002f_20000f_zf.ll",
+        "sf": "n_10002f_20000f_sf.ll",
+        "of": "n_10002f_20000f_of.ll"
+      },
+      "next": "n_10002f_20000f_next.ll",
+      "instructions": [
+        {
+          "address": 1048623,
+          "asm": "cmp r8b, 0x50"
+        },
+        {
+          "address": 1048627,
+          "asm": "je 0x100087"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048633,
+          "vpc": 2097167,
+          "node": "n_100039_20000f",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100039_200006",
+      "pc": 1048633,
+      "vpc": 2097158,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097158,
+        "rdi": null,
+        "r8": 96,
+        "r9": 2097159,
+        "cf": 0,
+        "pf": 0,
+        "af": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100039_200006_rax.ll",
+        "rcx": "n_100039_200006_rcx.ll",
+        "rdx": "n_100039_200006_rdx.ll",
+        "rsi": "n_100039_200006_rsi.ll",
+        "rdi": "n_100039_200006_rdi.ll",
+        "r8": "n_100039_200006_r8.ll",
+        "r9": "n_100039_200006_r9.ll",
+        "cf": "n_100039_200006_cf.ll",
+        "pf": "n_100039_200006_pf.ll",
+        "af": "n_100039_200006_af.ll",
+        "zf": "n_100039_200006_zf.ll",
+        "sf": "n_100039_200006_sf.ll",
+        "of": "n_100039_200006_of.ll"
+      },
+      "next": "n_100039_200006_next.ll",
+      "instructions": [
+        {
+          "address": 1048633,
+          "asm": "cmp r8b, 0x60"
+        },
+        {
+          "address": 1048637,
+          "asm": "je 0x10009f"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048735,
+          "vpc": 2097158,
+          "node": "n_10009f_200006",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100039_20000f",
+      "pc": 1048633,
+      "vpc": 2097167,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097167,
+        "rdi": null,
+        "r8": 255,
+        "r9": 2097161,
+        "cf": 0,
+        "pf": 1,
+        "af": 0,
+        "zf": 0,
+        "sf": 1,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100039_20000f_rax.ll",
+        "rcx": "n_100039_20000f_rcx.ll",
+        "rdx": "n_100039_20000f_rdx.ll",
+        "rsi": "n_100039_20000f_rsi.ll",
+        "rdi": "n_100039_20000f_rdi.ll",
+        "r8": "n_100039_20000f_r8.ll",
+        "r9": "n_100039_20000f_r9.ll",
+        "cf": "n_100039_20000f_cf.ll",
+        "pf": "n_100039_20000f_pf.ll",
+        "af": "n_100039_20000f_af.ll",
+        "zf": "n_100039_20000f_zf.ll",
+        "sf": "n_100039_20000f_sf.ll",
+        "of": "n_100039_20000f_of.ll"
+      },
+      "next": "n_100039_20000f_next.ll",
+      "instructions": [
+        {
+          "address": 1048633,
+          "asm": "cmp r8b, 0x60"
+        },
+        {
+          "address": 1048637,
+          "asm": "je 0x10009f"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048643,
+          "vpc": 2097167,
+          "node": "n_100043_20000f",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100043_20000f",
+      "pc": 1048643,
+      "vpc": 2097167,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097167,
+        "rdi": null,
+        "r8": 255,
+        "r9": 2097161,
+        "cf": 0,
+        "pf": 1,
+        "af": 0,
+        "zf": 0,
+        "sf": 1,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100043_20000f_rax.ll",
+        "rcx": "n_100043_20000f_rcx.ll",
+        "rdx": "n_100043_20000f_rdx.ll",
+        "rsi": "n_100043_20000f_rsi.ll",
+        "rdi": "n_100043_20000f_rdi.ll",
+        "r8": "n_100043_20000f_r8.ll",
+        "r9": "n_100043_20000f_r9.ll",
+        "cf": "n_100043_20000f_cf.ll",
+        "pf": "n_100043_20000f_pf.ll",
+        "af": "n_100043_20000f_af.ll",
+        "zf": "n_100043_20000f_zf.ll",
+        "sf": "n_100043_20000f_sf.ll",
+        "of": "n_100043_20000f_of.ll"
+      },
+      "next": "n_100043_20000f_next.ll",
+      "instructions": [
+        {
+          "address": 1048643,
+          "asm": "cmp r8b, 0xff"
+        },
+        {
+          "address": 1048647,
+          "asm": "je 0x1000ae"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048750,
+          "vpc": 2097167,
+          "node": "n_1000ae_20000f",
+          "exit": true
+        }
+      ]
+    },
+    {
+      "id": "n_10004f_200001",
+      "pc": 1048655,
+      "vpc": 2097153,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097153,
+        "rdi": null,
+        "r8": 16,
+        "r9": null,
+        "cf": 0,
+        "pf": 1,
+        "af": 0,
+        "zf": 1,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_10004f_200001_rax.ll",
+        "rcx": "n_10004f_200001_rcx.ll",
+        "rdx": "n_10004f_200001_rdx.ll",
+        "rsi": "n_10004f_200001_rsi.ll",
+        "rdi": "n_10004f_200001_rdi.ll",
+        "r8": "n_10004f_200001_r8.ll",
+        "r9": "n_10004f_200001_r9.ll",
+        "cf": "n_10004f_200001_cf.ll",
+        "pf": "n_10004f_200001_pf.ll",
+        "af": "n_10004f_200001_af.ll",
+        "zf": "n_10004f_200001_zf.ll",
+        "sf": "n_10004f_200001_sf.ll",
+        "of": "n_10004f_200001_of.ll"
+      },
+      "next": "n_10004f_200001_next.ll",
+      "instructions": [
+        {
+          "address": 1048655,
+          "asm": "mov edx, 0"
+        },
+        {
+          "address": 1048660,
+          "asm": "jmp 0x100000"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048576,
+          "vpc": 2097153,
+          "node": "n_100000_200001",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100059_200004",
+      "pc": 1048665,
+      "vpc": 2097156,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097156,
+        "rdi": null,
+        "r8": 32,
+        "r9": 2097159,
+        "cf": 0,
+        "pf": 1,
+        "af": 0,
+        "zf": 1,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100059_200004_rax.ll",
+        "rcx": "n_100059_200004_rcx.ll",
+        "rdx": "n_100059_200004_rdx.ll",
+        "rsi": "n_100059_200004_rsi.ll",
+        "rdi": "n_100059_200004_rdi.ll",
+        "r8": "n_100059_200004_r8.ll",
+        "r9": "n_100059_200004_r9.ll",
+        "cf": "n_100059_200004_cf.ll",
+        "pf": "n_100059_200004_pf.ll",
+        "af": "n_100059_200004_af.ll",
+        "zf": "n_100059_200004_zf.ll",
+        "sf": "n_100059_200004_sf.ll",
+        "of": "n_100059_200004_of.ll"
+      },
+      "next": "n_100059_200004_next.ll",
+      "instructions": [
+        {
+          "address": 1048665,
+          "asm": "movsx r8, byte ptr [rsi]"
+        },
+        {
+          "address": 1048669,
+          "asm": "inc rsi"
+        },
+        {
+          "address": 1048672,
+          "asm": "add rax, r8"
+        },
+        {
+          "address": 1048675,
+          "asm": "jmp 0x100000"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048576,
+          "vpc": 2097157,
+          "node": "n_100000_200005",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100059_200008",
+      "pc": 1048665,
+      "vpc": 2097160,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097160,
+        "rdi": null,
+        "r8": 32,
+        "r9": 2097159,
+        "cf": 0,
+        "pf": 1,
+        "af": 0,
+        "zf": 1,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100059_200008_rax.ll",
+        "rcx": "n_100059_200008_rcx.ll",
+        "rdx": "n_100059_200008_rdx.ll",
+        "rsi": "n_100059_200008_rsi.ll",
+        "rdi": "n_100059_200008_rdi.ll",
+        "r8": "n_100059_200008_r8.ll",
+        "r9": "n_100059_200008_r9.ll",
+        "cf": "n_100059_200008_cf.ll",
+        "pf": "n_100059_200008_pf.ll",
+        "af": "n_100059_200008_af.ll",
+        "zf": "n_100059_200008_zf.ll",
+        "sf": "n_100059_200008_sf.ll",
+        "of": "n_100059_200008_of.ll"
+      },
+      "next": "n_100059_200008_next.ll",
+      "instructions": [
+        {
+          "address": 1048665,
+          "asm": "movsx r8, byte ptr [rsi]"
+        },
+        {
+          "address": 1048669,
+          "asm": "inc rsi"
+        },
+        {
+          "address": 1048672,
+          "asm": "add rax, r8"
+        },
+        {
+          "address": 1048675,
+          "asm": "jmp 0x100000"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048576,
+          "vpc": 2097161,
+          "node": "n_100000_200009",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100059_20000a",
+      "pc": 1048665,
+      "vpc": 2097162,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097162,
+        "rdi": null,
+        "r8": 32,
+        "r9": null,
+        "cf": 0,
+        "pf": 1,
+        "af": 0,
+        "zf": 1,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100059_20000a_rax.ll",
+        "rcx": "n_100059_20000a_rcx.ll",
+        "rdx": "n_100059_20000a_rdx.ll",
+        "rsi": "n_100059_20000a_rsi.ll",
+        "rdi": "n_100059_20000a_rdi.ll",
+        "r8": "n_100059_20000a_r8.ll",
+        "r9": "n_100059_20000a_r9.ll",
+        "cf": "n_100059_20000a_cf.ll",
+        "pf": "n_100059_20000a_pf.ll",
+        "af": "n_100059_20000a_af.ll",
+        "zf": "n_100059_20000a_zf.ll",
+        "sf": "n_100059_20000a_sf.ll",
+        "of": "n_100059_20000a_of.ll"
+      },
+      "next": "n_100059_20000a_next.ll",
+      "instructions": [
+        {
+          "address": 1048665,
+          "asm": "movsx r8, byte ptr [rsi]"
+        },
+        {
+          "address": 1048669,
+          "asm": "inc rsi"
+        },
+        {
+          "address": 1048672,
+          "asm": "add rax, r8"
+        },
+        {
+          "address": 1048675,
+          "asm": "jmp 0x100000"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048576,
+          "vpc": 2097163,
+          "node": "n_100000_20000b",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100068_20000c",
+      "pc": 1048680,
+      "vpc": 2097164,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097164,
+        "rdi": null,
+        "r8": 48,
+        "r9": null,
+        "cf": 0,
+        "pf": 1,
+        "af": 0,
+        "zf": 1,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100068_20000c_rax.ll",
+        "rcx": "n_100068_20000c_rcx.ll",
+        "rdx": "n_100068_20000c_rdx.ll",
+        "rsi": "n_100068_20000c_rsi.ll",
+        "rdi": "n_100068_20000c_rdi.ll",
+        "r8": "n_100068_20000c_r8.ll",
+        "r9": "n_100068_20000c_r9.ll",
+        "cf": "n_100068_20000c_cf.ll",
+        "pf": "n_100068_20000c_pf.ll",
+        "af": "n_100068_20000c_af.ll",
+        "zf": "n_100068_20000c_zf.ll",
+        "sf": "n_100068_20000c_sf.ll",
+        "of": "n_100068_20000c_of.ll"
+      },
+      "next": "n_100068_20000c_next.ll",
+      "instructions": [
+        {
+          "address": 1048680,
+          "asm": "inc rdx"
+        },
+        {
+          "address": 1048683,
+          "asm": "jmp 0x100000"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048576,
+          "vpc": 2097164,
+          "node": "n_100000_20000c",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100070_20000d",
+      "pc": 1048688,
+      "vpc": 2097165,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": null,
+        "rsi": 2097165,
+        "rdi": null,
+        "r8": 64,
+        "r9": null,
+        "cf": 0,
+        "pf": 1,
+        "af": 0,
+        "zf": 1,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100070_20000d_rax.ll",
+        "rcx": "n_100070_20000d_rcx.ll",
+        "rdx": "n_100070_20000d_rdx.ll",
+        "rsi": "n_100070_20000d_rsi.ll",
+        "rdi": "n_100070_20000d_rdi.ll",
+        "r8": "n_100070_20000d_r8.ll",
+        "r9": "n_100070_20000d_r9.ll",
+        "cf": "n_100070_20000d_cf.ll",
+        "pf": "n_100070_20000d_pf.ll",
+        "af": "n_100070_20000d_af.ll",
+        "zf": "n_100070_20000d_zf.ll",
+        "sf": "n_100070_20000d_sf.ll",
+        "of": "n_100070_20000d_of.ll"
+      },
+      "next": "n_100070_20000d_next.ll",
+      "instructions": [
+        {
+          "address": 1048688,
+          "asm": "movsx r8, byte ptr [rsi]"
+        },
+        {
+          "address": 1048692,
+          "asm": "inc rsi"
+        },
+        {
+          "address": 1048695,
+          "asm": "lea r9, [rsi + r8]"
+        },
+        {
+          "address": 1048699,
+          "asm": "cmp rdx, rcx"
+        },
+        {
+          "address": 1048702,
+          "asm": "cmovl rsi, r9"
+        },
+        {
+          "address": 1048706,
+          "asm": "jmp 0x100000"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048576,
+          "vpc": 2097161,
+          "node": "n_100000_200009",
+          "exit": false
+        },
+        {
+          "pc": 1048576,
+          "vpc": 2097166,
+          "node": "n_100000_20000e",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_100087_200002",
+      "pc": 1048711,
+      "vpc": 2097154,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097154,
+        "rdi": null,
+        "r8": 80,
+        "r9": null,
+        "cf": 0,
+        "pf": 1,
+        "af": 0,
+        "zf": 1,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_100087_200002_rax.ll",
+        "rcx": "n_100087_200002_rcx.ll",
+        "rdx": "n_100087_200002_rdx.ll",
+        "rsi": "n_100087_200002_rsi.ll",
+        "rdi": "n_100087_200002_rdi.ll",
+        "r8": "n_100087_200002_r8.ll",
+        "r9": "n_100087_200002_r9.ll",
+        "cf": "n_100087_200002_cf.ll",
+        "pf": "n_100087_200002_pf.ll",
+        "af": "n_100087_200002_af.ll",
+        "zf": "n_100087_200002_zf.ll",
+        "sf": "n_100087_200002_sf.ll",
+        "of": "n_100087_200002_of.ll"
+      },
+      "next": "n_100087_200002_next.ll",
+      "instructions": [
+        {
+          "address": 1048711,
+          "asm": "movsx r8, byte ptr [rsi]"
+        },
+        {
+          "address": 1048715,
+          "asm": "inc rsi"
+        },
+        {
+          "address": 1048718,
+          "asm": "lea r9, [rsi + r8]"
+        },
+        {
+          "address": 1048722,
+          "asm": "cmp rdi, 0"
+        },
+        {
+          "address": 1048726,
+          "asm": "cmovs rsi, r9"
+        },
+        {
+          "address": 1048730,
+          "asm": "jmp 0x100000"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048576,
+          "vpc": 2097155,
+          "node": "n_100000_200003",
+          "exit": false
+        },
+        {
+          "pc": 1048576,
+          "vpc": 2097159,
+          "node": "n_100000_200007",
+          "exit": false
+        }
+      ]
+    },
+    {
+      "id": "n_10009f_200006",
+      "pc": 1048735,
+      "vpc": 2097158,
+      "state": {
+        "rax": null,
+        "rcx": 3,
+        "rdx": 0,
+        "rsi": 2097158,
+        "rdi": null,
+        "r8": 96,
+        "r9": 2097159,
+        "cf": 0,
+        "pf": 1,
+        "af": 0,
+        "zf": 1,
+        "sf": 0,
+        "of": 0
+      },
+      "updates": {
+        "rax": "n_10009f_200006_rax.ll",
+        "rcx": "n_10009f_200006_rcx.ll",
+        "rdx": "n_10009f_200006_rdx.ll",
+        "rsi": "n_10009f_200006_rsi.ll",
+        "rdi": "n_10009f_200006_rdi.ll",
+        "r8": "n_10009f_200006_r8.ll",
+        "r9": "n_10009f_200006_r9.ll",
+        "cf": "n_10009f_200006_cf.ll",
+        "pf": "n_10009f_200006_pf.ll",
+        "af": "n_10009f_200006_af.ll",
+        "zf": "n_10009f_200006_zf.ll",
+        "sf": "n_10009f_200006_sf.ll",
+        "of": "n_10009f_200006_of.ll"
+      },
+      "next": "n_10009f_200006_next.ll",
+      "instructions": [
+        {
+          "address": 1048735,
+          "asm": "movsx r8, byte ptr [rsi]"
+        },
+        {
+          "address": 1048739,
+          "asm": "inc rsi"
+        },
+        {
+          "address": 1048742,
+          "asm": "add rsi, r8"
+        },
+        {
+          "address": 1048745,
+          "asm": "jmp 0x100000"
+        }
+      ],
+      "successors": [
+        {
+          "pc": 1048576,
+          "vpc": 2097161,
+          "node": "n_100000_200009",
+          "exit": false
+        }
+      ]
+    }
+  ]
+}
